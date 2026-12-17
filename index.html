@@ -1,15 +1,464 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Adam Abamahdi — Computer Engineering student and AI specialist. Explore projects in artificial intelligence, full-stack development, and systems programming. Harvard CS50 certified." />
-    <meta name="keywords" content="Adam Abamahdi, AI engineer, software developer, portfolio, computer engineering, Harvard CS50, Python, React, full-stack" />
-    <title>Adam Abamahdi — AI & Software Engineer | Portfolio</title>
-    <script type="module" crossorigin src="/Profile/assets/index-CvefBkL1.js"></script>
-    <link rel="stylesheet" crossorigin href="/Profile/assets/index-gRtg7U2H.css">
+<html lang="en" data-theme="light"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ff5100">
+    <meta name="description" content="Adam Abamahdi – Computer science student. Software development, databases, process analysis and creative design.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Adam Abamahdi | Computer science · Software · Processes">
+    <meta property="og:description" content="Understand software. Rethink processes. The personal website of Adam Abamahdi.">
+    <title>Adam Abamahdi | Computer science · Software · Processes</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/Poppins-Regular.ttf" as="font" type="font/ttf" crossorigin="">
+    <link rel="preload" href="assets/fonts/Poppins-Bold.ttf" as="font" type="font/ttf" crossorigin="">
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('adam-theme');
+        document.documentElement.dataset.theme = ['light','dark'].includes(savedTheme) ? savedTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch { /* A private browser may disable storage. */ }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="experience.css">
+    <script src="locales.js" defer=""></script>
+    <script src="script.js" defer=""></script>
   </head>
   <body>
-    <div id="root"></div>
-  </body>
-</html>
+    
+    <div class="scroll-progress" aria-hidden="true"></div><a class="skip-link" href="#inhalt">Skip to content</a><svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-monogram" viewBox="0 0 76 48"><path d="M4 39 22 7h10l9 16L50 7h10L43 39H32l-5-10H16l-6 10H4Zm17-19h8l-4-7-4 7Z" fill="currentColor"></path><path d="m50 27 7 12h12L56 17Z" fill="currentColor"></path><path d="m63 4 9 0-5 9h-9Z" fill="#ff5100"></path></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 0 1-10-10 9 9 0 1 0 10 10Z"></path></symbol>
+      <symbol id="i-frame" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></symbol>
+      <symbol id="i-motion" viewBox="0 0 24 24"><path d="M2 17h4L12 7l6 10h4M2 7h4m12 0h4"></path><circle cx="12" cy="7" r="2"></circle></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><circle cx="8" cy="8" r="2"></circle><path d="m3 17 5-5 4 4 4-6 5 7"></path></symbol>
+      <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 4v16M17 4v16M3 9h4m-4 6h4m10-6h4m-4 6h4"></path></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+<symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 4 3-4 3m7 0h5"/></symbol>
+<symbol id="i-browser" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 8h20M6 5.5h.01M9 5.5h.01m0 6-3 3 3 3m6-6 3 3-3 3"/></symbol>
+<symbol id="i-office" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="i-python" viewBox="0 0 24 24"><path d="M12 3H8a3 3 0 0 0-3 3v6h8a3 3 0 0 0 3-3V3h-4Zm0 18h4a3 3 0 0 0 3-3v-6h-8a3 3 0 0 0-3 3v6h4ZM5 8H3v8h5m11 0h2V8h-5"/><path d="M9 6h.01M15 18h.01" stroke-width="2.5"/></symbol>
+<symbol id="i-java" viewBox="0 0 24 24"><path d="M5 10h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5v-5Zm12 1h2a3 3 0 0 1 0 6h-2M3 23h17M8 7c-3-3 4-3 1-6m4 6c-3-3 4-3 1-6"/></symbol>
+<symbol id="i-c" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><text class="skill-letter" x="12" y="16" text-anchor="middle">C</text></symbol>
+<symbol id="i-cpp" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><text class="skill-letter skill-letter-small" x="12" y="15" text-anchor="middle">C++</text></symbol>
+<symbol id="i-html" viewBox="0 0 24 24"><path d="M3 3h18l-2 17-7 2-7-2L3 3Z"/><path d="m9 8-3 4 3 4m6-8 3 4-3 4"/></symbol>
+<symbol id="i-css" viewBox="0 0 24 24"><path d="M3 3h18l-2 17-7 2-7-2L3 3ZM7 8h10l-1 8-4 1-4-1m0-4h8"/></symbol>
+<symbol id="i-js" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><text class="skill-letter skill-letter-js" x="12" y="16" text-anchor="middle">JS</text></symbol>
+<symbol id="i-git" viewBox="0 0 24 24"><path d="m12 2 10 10-10 10L2 12 12 2Zm-5 5 8 8m-5-5v8"/><circle cx="10" cy="10" r="1.5"/><circle cx="15" cy="15" r="1.5"/><circle cx="10" cy="18" r="1.5"/></symbol>
+<symbol id="i-mysql" viewBox="0 0 24 24"><ellipse cx="10" cy="5" rx="7" ry="3"/><path d="M3 5v13c0 3 9 4 13 1M3 11c0 3 10 4 14 1V5m-1 11c3-4 6-1 5 2m-6 4c3-3 6-1 7-3"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"></path></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"></path></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"></path></symbol>
+      <symbol id="i-process" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><path d="M17 14V6h-7M7 10v8h7"></path></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2"></circle><circle cx="19" cy="19" r="2"></circle><path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path></symbol>
+      <symbol id="i-bank" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5H2Zm2 14h16M6 10v8m6-8v8m6-8v8"></path></symbol>
+      <symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 4a4 4 0 0 0-7 2 4 4 0 0 0-2 7 4 4 0 0 0 4 6 3 3 0 0 0 5 1V4Zm0 0a4 4 0 0 1 7 2 4 4 0 0 1 2 7 4 4 0 0 1-4 6 3 3 0 0 1-5 1M7 8c2 0 2 3 0 3m10-3c-2 0-2 3 0 3M7 16h5m5-2h-5"></path></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v7c4 3 8 3 12 0v-7m4-2v9"></path></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 6 9 7 9-7"></path></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="m8 3-4 1c-3 7 9 19 16 16l1-4-6-3-2 3-5-5 3-2-3-6Z"></path></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 20c-5 2-5-3-7-3m14 5v-4c0-1-.3-2-1-2.5 4-.5 6-2 6-6a5 5 0 0 0-1.5-3.5 5 5 0 0 0-.1-3.5S18 2 15 4a13 13 0 0 0-6 0C6 2 4.6 2.5 4.6 2.5A5 5 0 0 0 4.5 6 5 5 0 0 0 3 9.5c0 4 2 5.5 6 6-.7.5-1 1.5-1 2.5v4"></path></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M7 10v7m0-10v.1M11 17v-7m0 3c0-4 6-4 6 0v4"></path></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z"></path></symbol>
+    </svg>
+    <header class="site-header">
+      <div class="header-inner container"><a class="brand" href="#start" aria-label="Adam Abamahdi – Home"><svg class="brand-mark" viewBox="0 0 76 48" aria-hidden="true"><use href="#i-monogram"></use></svg><span class="brand-name">Adam Abamahdi</span></a><button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" hidden=""><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
+        <nav id="navigation" class="navigation" aria-label="Main navigation"><a href="#profil"><svg class="icon nav-icon" aria-hidden="true"><use href="#i-brain"></use></svg><span class="nav-label">About</span></a><a href="#projekte"><svg class="icon nav-icon" aria-hidden="true"><use href="#i-process"></use></svg><span class="nav-label">Projects</span></a><a href="#werdegang"><svg class="icon nav-icon" aria-hidden="true"><use href="#i-cap"></use></svg><span class="nav-label">Education</span></a><a href="#kenntnisse"><svg class="icon nav-icon" aria-hidden="true"><use href="#i-code"></use></svg><span class="nav-label">Skills</span></a><a href="#kontakt"><svg class="icon nav-icon" aria-hidden="true"><use href="#i-mail"></use></svg><span class="nav-label">Contact</span></a><span class="nav-marker" aria-hidden="true"></span></nav>
+        <div class="header-controls">
+          <div class="language-switch" role="group" aria-label="Website language" hidden="">
+            <button type="button" data-language="en" aria-pressed="true" aria-label="Switch to English">EN</button>
+            <button type="button" data-language="de" aria-pressed="false" aria-label="Switch to German">DE</button>
+          </div>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" hidden="">
+            <svg class="icon sun-icon" aria-hidden="true"><use href="#i-sun"></use></svg>
+            <svg class="icon moon-icon" aria-hidden="true"><use href="#i-moon"></use></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="inhalt">
+      <section id="start" class="hero container" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="hero-intro"><span class="orange-line" aria-hidden="true"></span> Computer science student in Morocco</p>
+          <h1 id="hero-title">ADAM<br>ABAMAHDI<span class="name-period">.</span></h1>
+          <p class="hero-specialties">Computer science. Software. Processes.</p>
+          <p class="hero-description">I connect software development, databases and process analysis with creative and business thinking.</p>
+          <div class="hero-actions"><a class="button button-dark" href="#projekte">Explore my projects <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a class="text-link" href="#kontakt">Get in touch <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        </div>
+        <div class="hero-visual">
+          
+          <div class="portrait-field" aria-hidden="true"></div>
+          
+          <img class="portrait" src="assets/images/adam-abamahdi.webp" width="850" height="1219" alt="Adam Abamahdi wearing a black blazer with his arms crossed" fetchpriority="high">
+        </div>
+        <div class="hero-baseline"><span><span>Ideas into practice</span></span><a href="#profil">A little about me <span aria-hidden="true">↓</span></a></div>
+      </section>
+      <section id="profil" class="profile section-dark" aria-labelledby="profile-title">
+        <div class="container profile-layout">
+          <div class="profile-copy">
+            <p class="section-kicker">About <span class="accent-block" aria-hidden="true"></span></p>
+            <h2 id="profile-title">Understand software.<br>Rethink<br>processes.</h2>
+            <p>I study computer science at Université Ibn Zohr in Taroudant. I am interested in turning technical ideas into practical solutions for businesses.</p>
+            <a class="text-link light-link" href="#werdegang">My academic journey <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+          <div class="profile-window-wrap" data-window-state="open">
+            <button class="profile-reopen" type="button" hidden aria-label="Restore profile window">↗ adam.profile</button>
+            <div class="profile-window">
+              <div class="window-bar"><span><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg> adam.profile</span><span class="window-actions"><button class="window-minimize" type="button" aria-label="Minimize profile window" aria-expanded="true" aria-controls="profile-window-body">−</button><button class="window-restore" type="button" aria-label="Restore profile window">□</button><button class="window-close" type="button" aria-label="Close profile window">×</button></span></div>
+              <div class="window-body" id="profile-window-body"><span class="code-comment">// Who is Adam?</span>
+                <p class="window-greeting">Hi<span class="orange">!</span></p>
+                <p>I study <strong>computer science</strong> and connect</p>
+                <p class="code-topics">Software development<br>Databases<br>Process analysis</p>
+                <p>with creative and business thinking <span class="orange">:)</span></p>
+                <p class="window-goal">Through a work-study degree in business informatics, I want to develop practical IT solutions that help businesses work more efficiently and prepare for the future.</p>
+              </div>
+            </div>
+            <img class="profile-mascot" src="assets/images/creative-mascot.webp" width="300" height="294" alt="" loading="lazy"><img class="profile-mascot-search" src="assets/images/creative-mascot-search.png" width="1024" height="1024" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <section id="projekte" class="section-space container" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Projects <span class="accent-block" aria-hidden="true"></span></p>
+            <h2 id="projects-title">From an idea<br>to a system.</h2>
+          </div>
+          <p>Independent concepts, teamwork and course projects from my studies.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-dossier dossier-ops">
+            <div class="project-art cover-ops" aria-hidden="true"><div class="cover-word">360<span>°</span></div><svg class="ops-orbit" viewBox="0 0 340 240"><circle cx="170" cy="120" r="98"></circle><path d="M170 22v196M72 120h196"></path><circle cx="170" cy="22" r="5"></circle><circle cx="255" cy="169" r="5"></circle><circle cx="85" cy="169" r="5"></circle></svg><div class="cover-caption"><span>Maintenance</span><span>Energy</span><span>Costs</span></div></div>
+            <div class="project-info">
+              <p class="project-meta">2026 – present · Independent IT and business project</p>
+              <h3>SmartOps 360</h3>
+              <p>Maintenance, energy analysis and cost control.</p>
+              <div class="project-bottom"><span class="project-tag">Concept development</span><svg class="icon" aria-hidden="true"><use href="#i-process"></use></svg></div>
+              <details class="project-details">
+                <summary><span class="summary-label">Read project notes</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></summary>
+                <p>Concept development for an IT and business project focused on maintenance, energy analysis and cost control.</p>
+              </details>
+            </div>
+          <span class="dossier-corner" aria-hidden="true"></span></article>
+          <article class="project-card project-dossier dossier-transport">
+            <div class="project-art cover-transport" aria-hidden="true"><svg class="transport-blueprint" viewBox="0 0 400 260"><defs><pattern id="route-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="currentColor" stroke-width=".35"></path></pattern></defs><rect width="400" height="260" fill="url(#route-grid)" opacity=".25"></rect><path class="route-base" d="M55 200h115V60h175"></path><path class="route-live" d="M55 200h115V60h175"></path><circle cx="55" cy="200" r="9"></circle><circle cx="345" cy="60" r="9"></circle><path d="m337 52 16 16m0-16-16 16" class="route-cross"></path><text x="43" y="172">A</text><text x="335" y="100">B</text></svg><div class="cover-caption"><span>Orders</span><span>Routes</span><span>Resources</span></div></div>
+            <div class="project-info">
+              <p class="project-meta">2026 – present · University team project</p>
+              <h3>Transport Management System</h3>
+              <p>Transport orders, routes and resources.</p>
+              <div class="project-bottom"><span class="project-tag">System design</span><svg class="icon" aria-hidden="true"><use href="#i-route"></use></svg></div>
+              <details class="project-details">
+                <summary><span class="summary-label">Read project notes</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></summary>
+                <p>System design in a university team for managing transport orders, routes and resources.</p>
+              </details>
+            </div>
+          <span class="dossier-corner" aria-hidden="true"></span></article>
+          <article class="project-card project-dossier dossier-bank">
+            <div class="project-art cover-bank" aria-hidden="true"><div class="ledger-code">{<span>C</span>}</div><div class="ledger-lines"><i></i><i></i><i></i><i></i></div><div class="cover-caption"><span>Accounts</span><span>Transactions</span><span>Storage</span></div></div>
+            <div class="project-info">
+              <p class="project-meta">2026 · Harvard final project</p>
+              <h3>Bank Management System</h3>
+              <p>Account management, transactions and data storage.</p>
+              <div class="project-bottom"><span class="project-tag">C</span><svg class="icon" aria-hidden="true"><use href="#i-bank"></use></svg></div>
+              <details class="project-details">
+                <summary><span class="summary-label">Read project notes</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></summary>
+                <p>A final project in C focused on account management, transactions and data storage.</p>
+              </details>
+            </div>
+          <span class="dossier-corner" aria-hidden="true"></span></article>
+          <article class="project-card project-dossier dossier-logic">
+            <div class="project-art cover-logic" aria-hidden="true"><div class="logic-statement"><span>IF</span><svg viewBox="0 0 130 45"><path d="M3 23h120m-22-19 22 19-22 19"></path></svg><span>THEN</span></div><div class="logic-tiles"><span>p</span><span>∧</span><span>q</span><span>∴</span></div><div class="cover-caption"><span>Knowledge</span><span>Python</span><span>AI</span></div></div>
+            <div class="project-info">
+              <p class="project-meta">2026 · Harvard AI course project</p>
+              <h3>Knowledge</h3>
+              <p>Logic puzzles and Minesweeper with Python and AI.</p>
+              <div class="project-bottom"><span class="project-tag">Python · AI</span><svg class="icon" aria-hidden="true"><use href="#i-brain"></use></svg></div>
+              <details class="project-details">
+                <summary><span class="summary-label">Read project notes</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></summary>
+                <p>An AI course project exploring knowledge-based problem solving through logic puzzles and Minesweeper.</p>
+              </details>
+            </div>
+          <span class="dossier-corner" aria-hidden="true"></span></article>
+        </div>
+        <a class="text-link projects-github" href="https://github.com/Abamahdi7" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> Find me on GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+      </section>
+      <section id="werdegang" class="education section-space" aria-labelledby="education-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Academic journey <span class="accent-block" aria-hidden="true"></span></p>
+              <h2 id="education-title">A solid foundation.<br>A clear direction.</h2>
+            </div>
+          </div>
+          <div class="timeline">
+            <article class="education-entry">
+              <div class="education-date"><span class="timeline-dot" aria-hidden="true"></span>
+                <p>09/2024</p>
+                <span>– present</span><span class="study-status">In progress</span>
+              </div>
+              <div class="education-content"><svg class="icon education-icon" aria-hidden="true"><use href="#i-cap"></use></svg>
+                <h3>Bachelor’s studies in Computer Science</h3>
+                <p class="institution">Université Ibn Zohr</p>
+                <p class="muted">Taroudant, Morocco</p>
+                <details class="course-details" open="">
+                  <summary>Explore my coursework <span aria-hidden="true">+</span></summary>
+                  <div class="course-grid">
+                    <div>
+                      <h4>Mathematics &amp; analysis</h4>
+                      <ul>
+                        <li>Calculus</li>
+<li>Linear algebra</li>
+                        <li>Statistics</li>
+                        <li>Numerical mathematics</li>
+                        <li>Operations Research</li>
+                        <li>Data analysis</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4>Computing &amp; IT systems</h4>
+                      <ul>
+                        <li>Python</li>
+<li>C</li>
+<li>C++</li>
+<li>JavaScript</li>
+                        <li>Web development</li>
+                        <li>Object-oriented programming (OOP)</li>
+<li>UML</li>
+<li>Algorithms</li>
+<li>Data structures</li>
+                        <li>SQL</li>
+<li>Relational databases</li>
+<li>Advanced databases</li>
+                        <li>Project management</li>
+<li>Agile methods</li>
+                        <li>Operating systems</li>
+<li>Computer architecture</li>
+                        <li>Computer networks</li>
+<li>Cloud computing</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4>Physics &amp; fundamentals</h4>
+                      <ul>
+                        <li>Mechanics</li>
+                        <li>Thermodynamics</li>
+                        <li>Electricity and magnetism</li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </article>
+            <article class="education-entry">
+              <div class="education-date"><span class="timeline-dot" aria-hidden="true"></span>
+                <p>2024</p>
+              </div>
+              <div class="education-content">
+                <h3>Moroccan Baccalaureate</h3>
+                <p class="institution">Physical sciences</p>
+                <p class="muted">Lycée El Chabbi · Morocco</p>
+                <p class="grade">Final grade: <strong>Good</strong></p>
+                <details class="course-details">
+                  <summary>Explore the subjects <span aria-hidden="true">+</span></summary>
+                  <div class="course-grid">
+                    <div>
+                      <h4>Mathematics</h4>
+                      <ul>
+                        <li>Calculus</li>
+                        <li>Algebra</li>
+                        <li>Problem solving</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4>Physics</h4>
+                      <ul>
+                        <li>Mechanics</li>
+                        <li>Thermal physics</li>
+                        <li>Electricity</li>
+                        <li>Energy</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h4>Chemistry</h4>
+                      <ul>
+                        <li>Chemical reactions</li>
+                        <li>Acids and bases</li>
+                      </ul>
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="kenntnisse" class="skills section-dark section-space" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Technical &amp; professional skills <span class="accent-block" aria-hidden="true"></span></p>
+              <div class="toolkit-title-row"><h2 id="skills-title">My toolkit.</h2><button class="toolkit-motion-toggle" type="button" aria-pressed="true" aria-label="Pause skill floating" hidden><svg class="motion-pause icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="motion-play icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"/></svg></button></div>
+            </div>
+            <p>Technical foundations, analytical thinking and a love of problem solving.</p>
+          </div>
+          <div class="toolkit-groups">
+<section class="toolkit-group toolkit-programming" aria-labelledby="toolkit-programming-title"><div class="toolkit-group-heading"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg><h3 id="toolkit-programming-title">Programming languages</h3></div><ul class="skill-items"><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-python"></use></svg><span>Python</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-java"></use></svg><span>Java</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-c"></use></svg><span>C</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-cpp"></use></svg><span>C++</span></li></ul></section>
+<section class="toolkit-group toolkit-web" aria-labelledby="toolkit-web-title"><div class="toolkit-group-heading"><svg class="icon" aria-hidden="true"><use href="#i-browser"></use></svg><h3 id="toolkit-web-title">Web technologies</h3></div><ul class="skill-items"><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-html"></use></svg><span>HTML</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-css"></use></svg><span>CSS</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-js"></use></svg><span>JavaScript</span></li></ul></section>
+<section class="toolkit-group toolkit-databases" aria-labelledby="toolkit-databases-title"><div class="toolkit-group-heading"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg><h3 id="toolkit-databases-title">Databases</h3></div><ul class="skill-items"><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-database"></use></svg><span>SQL</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-mysql"></use></svg><span>MySQL</span></li></ul></section>
+<section class="toolkit-group toolkit-development" aria-labelledby="toolkit-development-title"><div class="toolkit-group-heading"><svg class="icon" aria-hidden="true"><use href="#i-terminal"></use></svg><h3 id="toolkit-development-title">Development environment</h3></div><ul class="skill-items"><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-git"></use></svg><span>Git</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-github"></use></svg><span>GitHub</span></li><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-terminal"></use></svg><span>Linux</span></li></ul></section>
+<section class="toolkit-group toolkit-productivity" aria-labelledby="toolkit-productivity-title"><div class="toolkit-group-heading"><svg class="icon" aria-hidden="true"><use href="#i-office"></use></svg><h3 id="toolkit-productivity-title">Productivity</h3></div><ul class="skill-items"><li><svg class="icon skill-icon" aria-hidden="true"><use href="#i-office"></use></svg><span>Microsoft Office</span></li></ul></section>
+</div>
+<div class="skill-bottom">
+            <div><svg class="icon" aria-hidden="true"><use href="#i-process"></use></svg>
+              <h3>Methods</h3>
+              <ul>
+                <li>Object-oriented programming (OOP)</li>
+                <li>UML</li>
+                <li>Database modelling</li>
+                <li>Data analysis</li>
+                <li>Business process analysis</li>
+              </ul>
+            </div>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-brain"></use></svg>
+              <h3>Analytical skills</h3>
+              <ul>
+                <li>Statistics</li>
+                <li>Operations Research</li>
+                <li>Algorithms</li>
+                <li>Data structures</li>
+              </ul>
+            </div>
+            <div><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+              <h3>Soft Skills</h3>
+              <ul>
+                <li>Analytical thinking</li>
+                <li>Creativity</li>
+                <li>Problem-solving skills</li>
+                <li>Teamwork</li>
+                <li>Initiative</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="creative" class="creative container section-space" aria-labelledby="creative-title">
+        <div class="creative-statement studio-panel">
+  <div class="studio-art" aria-hidden="true">
+    <div class="studio-colorfield"></div>
+    <div class="studio-guides"><i></i><i></i><i></i></div>
+    <svg class="motion-glyph" viewBox="0 0 240 240"><path d="M110 18h28l-8 64-20 14Z" transform="rotate(0 120 120)"/><path d="M110 18h28l-8 64-20 14Z" transform="rotate(45 120 120)"/><path d="M110 18h28l-8 64-20 14Z" transform="rotate(90 120 120)"/><path d="M110 18h28l-8 64-20 14Z" transform="rotate(135 120 120)"/><path d="M110 18h28l-8 64-20 14Z" transform="rotate(180 120 120)"/><path d="M110 18h28l-8 64-20 14Z" transform="rotate(225 120 120)"/><path d="M110 18h28l-8 64-20 14Z" transform="rotate(270 120 120)"/><path d="M110 18h28l-8 64-20 14Z" transform="rotate(315 120 120)"/></svg>
+    <div class="type-glass"><span class="type-label">Type</span><span class="type-specimen">Aa</span><i></i></div>
+    <div class="curve-glass"><svg viewBox="0 0 260 90"><path class="curve-tangent" d="M24 65 85 17M175 73 236 25"/><path class="curve-path" d="M24 65C85 17 175 73 236 25"/><g class="curve-nodes"><rect x="20" y="61" width="8" height="8"/><rect x="232" y="21" width="8" height="8"/><circle cx="85" cy="17" r="3"/><circle cx="175" cy="73" r="3"/></g></svg><span>Shape</span></div>
+    <span class="studio-cross cross-one"></span><span class="studio-cross cross-two"></span>
+  </div>
+  <button class="creative-motion-toggle" type="button" aria-pressed="true" aria-label="Pause motion" hidden><svg class="motion-pause icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg><svg class="motion-play icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"/></svg></button>
+  <div class="studio-copy"><p class="studio-kicker">Creative interests</p><h2 id="creative-title">Technology<br>meets<br>creativity.</h2><p class="studio-description">Creating, editing and<br>visualising digital content.</p></div>
+  <div class="studio-timeline" aria-hidden="true"><span>Motion</span><div class="timeline-track"><i></i><i></i><i></i><i></i><b></b></div><svg viewBox="0 0 24 24"><path d="m5 12 7-7 7 7-7 7-7-7Z"/></svg></div>
+</div>
+<div class="creative-list">
+          <div class="creative-interest" tabindex="0" role="group" aria-labelledby="creative-interest-1"><span aria-hidden="true"><svg class="icon"><use href="#i-frame"></use></svg></span>
+            <div>
+              <h3 id="creative-interest-1">Social Media Management</h3>
+              <p>Planning content and designing posts</p>
+            </div>
+          </div>
+          <div class="creative-interest" tabindex="0" role="group" aria-labelledby="creative-interest-2"><span aria-hidden="true"><svg class="icon"><use href="#i-motion"></use></svg></span>
+            <div>
+              <h3 id="creative-interest-2">Motion Graphics</h3>
+              <p>Animating graphics and typography</p>
+            </div>
+          </div>
+          <div class="creative-interest" tabindex="0" role="group" aria-labelledby="creative-interest-3"><span aria-hidden="true"><svg class="icon"><use href="#i-image"></use></svg></span>
+            <div>
+              <h3 id="creative-interest-3">Photoshop</h3>
+              <p>Image editing and creative compositing</p>
+            </div>
+          </div>
+          <div class="creative-interest" tabindex="0" role="group" aria-labelledby="creative-interest-4"><span aria-hidden="true"><svg class="icon"><use href="#i-film"></use></svg></span>
+            <div>
+              <h3 id="creative-interest-4">Video editing · Premiere Pro</h3>
+              <p>Cutting, structuring and editing videos</p>
+            </div>
+          </div>
+          <div class="creative-interest" tabindex="0" role="group" aria-labelledby="creative-interest-5"><span aria-hidden="true"><svg class="icon"><use href="#i-spark"></use></svg></span>
+            <div>
+              <h3 id="creative-interest-5">Visualisation</h3>
+              <p>Explaining information and ideas visually</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="qualifications container section-space" aria-label="Certificates and languages">
+        <div class="certificates">
+          <p class="section-kicker">Continued learning <span class="accent-block" aria-hidden="true"></span></p>
+          <h2>Certificates.</h2>
+          <ul class="certificate-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-brain"></use></svg>
+              <div>
+                <h3>AI with Python</h3>
+                <p>Harvard University</p>
+              </div>
+              <span>2026</span>
+            </li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-cap"></use></svg>
+              <div>
+                <h3>Computer Science</h3>
+                <p>Harvard University</p>
+              </div>
+              <span>2026</span>
+            </li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg>
+              <div>
+                <h3>Programming with Python</h3>
+                <p>Harvard University</p>
+              </div>
+              <span>2025</span>
+            </li>
+          </ul>
+        </div>
+        <div class="languages">
+          <p class="section-kicker">Languages</p>
+          <h2>Four languages.<br>Many perspectives.</h2>
+          <div class="language-list language-cards">
+            <button class="language-card" type="button" aria-pressed="false">
+              <span class="language-card-inner">
+                <span class="language-face language-front" aria-hidden="true"><span class="language-code">AR</span><span class="language-name">Arabic</span><svg class="icon language-turn" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+                <span class="language-face language-back"><span class="language-orb" aria-hidden="true"></span><span class="language-name">Arabic</span><span class="language-level">Native language</span><span class="language-back-code" aria-hidden="true">AR</span></span>
+              </span>
+            </button>
+            <button class="language-card" type="button" aria-pressed="false">
+              <span class="language-card-inner">
+                <span class="language-face language-front" aria-hidden="true"><span class="language-code">DE</span><span class="language-name">German</span><svg class="icon language-turn" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+                <span class="language-face language-back"><span class="language-orb" aria-hidden="true"></span><span class="language-name">German</span><span class="language-level">Good proficiency (B2)</span><span class="language-back-code" aria-hidden="true">DE</span></span>
+              </span>
+            </button>
+            <button class="language-card" type="button" aria-pressed="false">
+              <span class="language-card-inner">
+                <span class="language-face language-front" aria-hidden="true"><span class="language-code">EN</span><span class="language-name">English</span><svg class="icon language-turn" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+                <span class="language-face language-back"><span class="language-orb" aria-hidden="true"></span><span class="language-name">English</span><span class="language-level">Good proficiency</span><span class="language-back-code" aria-hidden="true">EN</span></span>
+              </span>
+            </button>
+            <button class="language-card" type="button" aria-pressed="false">
+              <span class="language-card-inner">
+                <span class="language-face language-front" aria-hidden="true"><span class="language-code">FR</span><span class="language-name">French</span><svg class="icon language-turn" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+                <span class="language-face language-back"><span class="language-orb" aria-hidden="true"></span><span class="language-name">French</span><span class="language-level">Good proficiency</span><span class="language-back-code" aria-hidden="true">FR</span></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="kontakt" class="contact section-space" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div class="contact-copy">
+            <p class="section-kicker">Contact <span class="accent-block" aria-hidden="true"></span></p>
+            <h2 id="contact-title">Let’s start<br>a conversation<br>together<span class="orange">.</span></h2>
+            <p>About computer science, new ideas and my next step into business informatics.</p>
+          </div>
+          <div class="contact-links"><a href="mailto:abamahdiadam2006@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span><small>Email</small><strong>abamahdiadam2006@gmail.com</strong></span><svg class="icon link-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a href="https://www.linkedin.com/in/adam-abamahdi" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg><span><small>LinkedIn</small><strong>adam-abamahdi</strong></span><svg class="icon link-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a><a href="https://github.com/Abamahdi7" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg><span><small>GitHub</small><strong>Abamahdi7</strong></span><svg class="icon link-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer container"><a class="brand" href="#start" aria-label="Adam Abamahdi – Back to top"><svg class="brand-mark" viewBox="0 0 76 48" aria-hidden="true"><use href="#i-monogram"></use></svg><span class="footer-name">Adam Abamahdi<br><small>Computer science · Software · Processes</small></span></a>
+      <p>© Adam Abamahdi</p>
+      <a class="back-top" href="#start">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  
+
+</body></html>
